@@ -24,3 +24,7 @@ De gegevens komen van Gocdkey.nl en zijn afkomstig uit winkelprijzen, IsThereAny
 ## Pc en Xbox op 23 november 2026
 
 De nieuwe meting bevat vier spellen op beide platforms plus vier afzonderlijke edities. De twaalf prijskaarten laten per winkel de basisprijs, activatie, regio en controletijd zien. [Lees de bevindingen en bekijk alle winkelrijen](metingen/2026-11-23/README.md).
+
+## Nederlandse kassaprijzen op 28 november 2026
+
+Bij Kinguin en Loaded vergeleken we de getoonde productprijs met het totaal na keuze voor Nederland. [Bekijk de zes waarnemingen en de meetmethode](https://hatseflatsh.github.io/gocdkey-prijsonderzoek/metingen/2026-11-28/), [open de CSV](metingen/2026-11-28/kassaprijzen.csv) of [download de persbijlage](metingen/2026-11-28/persbijlage.pdf).

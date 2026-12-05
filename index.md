@@ -7,6 +7,9 @@ permalink: /
 # Nederlandse gameprijzen onderzoeken
 Dit is het openbare onderzoeksarchief van GoCDKey, de Nederlandse prijsvergelijker van Linktool B.V. Je kunt de uitkomsten per winkel controleren en met hetzelfde script een nieuwe prijsmeting doen.
 
+## Van productprijs naar kassa op 28 november 2026
+Zes winkelmandjes bij Kinguin en Loaded laten zien hoe de Nederlandse eindprijs afweek van de productprijs. [Bekijk de kassaprijzen, methode en downloadbare CSV]({{ '/metingen/2026-11-28/' | relative_url }}).
+
 ## Coöpgames voor Steam op 24 november 2026
 Bij welke van tien coöpgames was een keyshop voordeliger dan een officiële Steam-aanbieding? In de selectie tellen de activatiemethode en de ouderdom van de winkelprijs mee. [Lees de vergelijking en controleer de winkelprijzen per game]({{ '/metingen/2026-11-24/' | relative_url }}).
 
