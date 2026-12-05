@@ -10,6 +10,12 @@ Dit is het openbare onderzoeksarchief van GoCDKey, de Nederlandse prijsvergelijk
 ## Van productprijs naar kassa op 28 november 2026
 Zes winkelmandjes bij Kinguin en Loaded laten zien hoe de Nederlandse eindprijs afweek van de productprijs. [Bekijk de kassaprijzen, methode en downloadbare CSV]({{ '/metingen/2026-11-28/' | relative_url }}).
 
+## Maandelijkse prijsindex voor 166 pc-games
+
+De reeks volgt van december 2025 tot en met november 2026 de laagste prijzen bij officiële winkels. December 2025 is de basismaand met index 100. De meting is uitgevoerd op 27 november. De novembercijfers zijn voorlopig en lopen tot en met 26 november.
+
+[Download de twaalf maandcijfers als CSV]({{ '/prijsindex.csv' | relative_url }}) of [bekijk de tabel en meetmethode op GoCDKey.nl](https://gocdkey.nl/prijsindex).
+
 ## Coöpgames voor Steam op 24 november 2026
 Bij welke van tien coöpgames was een keyshop voordeliger dan een officiële Steam-aanbieding? In de selectie tellen de activatiemethode en de ouderdom van de winkelprijs mee. [Lees de vergelijking en controleer de winkelprijzen per game]({{ '/metingen/2026-11-24/' | relative_url }}).
 
