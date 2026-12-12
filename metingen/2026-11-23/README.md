@@ -49,6 +49,25 @@ Voor elk minimum vergelijken we de in euro vermelde prijzen van de rijen met bev
 
 Het veld activatie vermeldt voor PC bijvoorbeeld Steam, GOG of de EA app. Voor console kan dit veld een Xbox-generatie of Xbox Live noemen. De API specificeert de levervorm (downloadcode, winkellicentie of schijf) en eventuele verzend-, betaal- en servicekosten niet afzonderlijk per rij. Een label Xbox Series X geeft op zichzelf geen bevestiging voor een Series S. Bij tien rijen ontbreekt een benoemd activatieplatform, bij 98 rijen laat de bron de regio open. Alle regio- en activatielabels in de CSV volgen de bron. De weergegeven voorraadstatus geldt voor het tijdstip van de winkelcontrole.
 
+## Bij welke toeslag verdwijnt het voordeel van een Steam-key?
+
+Aanvullende berekening van 12 december met de prijzen van 23 november 2026. Voor Hogwarts Legacy was een verschil van 43 cent al genoeg om de twee prijzen gelijk te trekken. Voor Cyberpunk 2077 was dat € 12,79. De eerdere tabellen vergelijken meerdere activatieplatforms. Hier tellen uitsluitend Steam-aanbiedingen mee.
+
+| PC-game | Laagste officiële prijs | Laagste keyshopprijs | Verschil vóór kosten |
+|---|---:|---:|---:|
+| Cyberpunk 2077 | € 59,99 | € 47,20 | € 12,79 |
+| Farming Simulator 25 | € 19,99 | € 13,66 | € 6,33 |
+| Battlefield 6 | € 23,09 | € 18,66 | € 4,43 |
+| Kerbal Space Program | € 9,14 | € 5,09 | € 4,05 |
+| Assetto Corsa | € 4,09 | € 3,54 | € 0,55 |
+| Hogwarts Legacy | € 5,29 | € 4,86 | € 0,43 |
+
+Zo reken je mee met [het bronbestand](aanbiedingen.csv). Filter op PC, Standaard, Steam en bevestigde voorraad. Van de 150 rijen blijven er 94 over. Neem per titel en winkeltype de laagste prijs. Trek de keyshopprijs af van de officiële prijs. De uitkomst laat zien hoeveel extra kosten de keyshop kan rekenen voordat de prijzen gelijk zijn, als de officiële prijs gelijk blijft. De werkelijke toeslagen zijn bij deze meting niet gemeten. Controleer ook altijd of de sleutel in jouw regio werkt.
+
+[Vergelijk je eigen kassabedragen bij GoCDKey](https://gocdkey.nl/deals/steam-keys#kassaverschil) of [download de grafiek met alle zes verschillen](Steam-kassaverschil.png).
+
+![Prijsverschillen van zes Steam-games op 23 november 2026, van € 0,43 voor Hogwarts Legacy tot € 12,79 voor Cyberpunk 2077. De waarden staan in de tabel.](Steam-kassaverschil.png)
+
 ## Bestand en herhaling
 
 Het CSV-bestand bevat één regel per aanbod, gebruikt UTF-8, een komma als scheidingsteken en een punt als decimaalteken. De kolommen `winkel_gecontroleerd_utc`, `bron_gegenereerd_utc` en `opgehaald_utc` onderscheiden de controle van de winkelprijs, het genereren van de API-weergave en het moment waarop deze uitgave die weergave heeft opgehaald. De winkelcontroles in deze opname liggen op 22 november 2026 tussen 16.30.04 en 23.45.07 UTC. [Download de 150 winkelrijen](aanbiedingen.csv)
