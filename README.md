@@ -5,6 +5,10 @@ Hoeveel verschilt een Steam-aankoop bij een officiële winkel van een Steam-sleu
     python3 vergelijk_steam.py > peiling.csv
     python3 vergelijk_steam.py dispatch battlefield-6
 
+## Twee weeklijsten met aanbiedingen vergelijken
+
+[Welke aanbiedingen stonden een week later opnieuw in de top 50?](https://hatseflatsh.github.io/gocdkey-prijsonderzoek/metingen/2026-12-07/) De meting over 30 november en 7 december 2026 bevat alle 80 spel- en platformcombinaties uit twee weeklijsten. Bekijk de [gekoppelde gegevens](metingen/2026-12-07/vergelijking.csv) of herhaal de analyse met het [Python-script](metingen/2026-12-07/vergelijk.py).
+
 ## Peiling van 20 november 2026
 
 | Basisspel voor pc | Officiële winkel met Steam-activatie | Keyshop met Steam-activatie | Verschil |

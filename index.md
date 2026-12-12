@@ -7,6 +7,10 @@ permalink: /
 # Nederlandse gameprijzen onderzoeken
 Dit is het openbare onderzoeksarchief van GoCDKey, de Nederlandse prijsvergelijker van Linktool B.V. Je kunt de uitkomsten per winkel controleren en met hetzelfde script een nieuwe prijsmeting doen.
 
+## Welke aanbiedingen stonden een week later opnieuw in de top 50?
+
+Op 7 december 2026 stonden 20 van de 50 aanbiedingen van 30 november opnieuw in de lijst voor hetzelfde spel en platform. Bij één spel bleef de korting 95% terwijl de prijs met 29 cent steeg. [Bekijk de vijf prijsstijgingen en controleer alle 80 combinaties]({{ '/metingen/2026-12-07/' | relative_url }}).
+
 ## Van productprijs naar kassa op 28 november 2026
 Zes winkelmandjes bij Kinguin en Loaded laten zien hoe de Nederlandse eindprijs afweek van de productprijs. [Bekijk de kassaprijzen, methode en downloadbare CSV]({{ '/metingen/2026-11-28/' | relative_url }}).
 
